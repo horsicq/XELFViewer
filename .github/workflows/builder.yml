@@ -60,16 +60,9 @@ jobs:
         with:
           arch: x86
 
-      - name: Set up Python for Qt installation
-        uses: actions/setup-python@v6
-        with:
-          python-version: '3.12'
-          architecture: x64
-
       - name: Install Qt
         uses: jurplel/install-qt-action@v4
         with:
-          setup-python: 'false'
           version: '5.15.2'
           host: 'windows'
           target: 'desktop'
@@ -116,16 +109,9 @@ jobs:
         with:
           arch: x64
 
-      - name: Set up Python for Qt installation
-        uses: actions/setup-python@v6
-        with:
-          python-version: '3.12'
-          architecture: x64
-
       - name: Install Qt
         uses: jurplel/install-qt-action@v4
         with:
-          setup-python: 'false'
           version: '5.15.2'
           host: 'windows'
           target: 'desktop'
